@@ -1,0 +1,6 @@
+# pip install -r requirements.txt   (versões testadas juntas)
+fastapi==0.168.3        # servidor HTTP (equivalente ao Fastify)
+uvicorn==0.58.0         # "motor" que roda o FastAPI (o Fastify já vem com o seu)
+httpx==0.29.0           # cliente HTTP: é com ele que falamos com o OpenRouter
+python-dotenv==1.2.4    # lê o .env (equivalente ao node --env-file .env)
+pytest==9.2.0           # testes (equivalente ao node:test)
