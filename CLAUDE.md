@@ -27,5 +27,8 @@ Ferramentas: uv (gerenciador de pacotes), python-dotenv, LangChain para Python.
 
 ## Progresso e pendências
 - Módulo 1, exemplos 12 (embeddings + Neo4j) e 13 (RAG) concluídos e rodando na máquina do aluno (Windows, pip).
+- Módulo 2: exemplos 01 (smart model router gateway, FastAPI + httpx) e 02 (introdução ao LangGraph) concluídos.
+  O aluno implementou sozinho o nó 'reverse' no 02. Conceitos vistos: gateway, roteamento por critério no OpenRouter,
+  workflow x agente, harness x modelo, camadas de segurança, StateGraph/nós/arestas/reducers/stream.
 - Pendente: aprofundar LangChain em si (core vs integrações, Runnables/LCEL). Aluno pediu para estudar no futuro.
 - Modelos ":free" do OpenRouter mudam com frequência; o da aula (gemma-3-27b-it:free) já não funciona.
